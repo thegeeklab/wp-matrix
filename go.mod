@@ -6,8 +6,8 @@ require (
 	github.com/microcosm-cc/bluemonday v1.0.27
 	github.com/rs/zerolog v1.35.1
 	github.com/stretchr/testify v1.12.1
-	github.com/thegeeklab/wp-plugin-go/v8 v8.0.6
-	github.com/urfave/cli/v3 v3.14.0
+	github.com/thegeeklab/wp-plugin-go/v8 v8.0.7
+	github.com/urfave/cli/v3 v3.15.2
 	maunium.net/go/mautrix v0.34.0
 )
 
